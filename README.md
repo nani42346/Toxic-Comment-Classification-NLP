@@ -46,7 +46,7 @@ accuracy would be much lower.
 pip install pandas numpy matplotlib seaborn scikit-learn nltk contractions
 ```
 Then open `koteswara_rao_toxic_assignment.ipynb` in Jupyter or VS Code and run all cells from top to
-bottom. The CSV file must be in the same folder. The NLTK data (`punkt`, `stopwords`, `wordnet`,
+bottom. The CSV file must be in the same folder. The NLTK data (`punkt_tab`, `stopwords`, `wordnet`,
 `omw-1.4`) is downloaded by the notebook.
 
 ## Project structure
